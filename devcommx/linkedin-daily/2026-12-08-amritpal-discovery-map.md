@@ -18,7 +18,7 @@ There are 7 places B2B buyers find you now.
 
 Plenty of SEO plans still cover one or two. I mapped all seven for 2026/27, with the tools behind each 👇
 
-1. Search: get found for the problems buyers type into Google and Bing.
+1. Search: get found for the problems buyers type into search.
 Google Search Console: see which queries and pages earn clicks, now including AI Overviews and AI Mode.
 Screaming Frog: crawl the site like a search engine and catch what blocks indexing.
 Semrush: track your rankings and the keywords competitors win.
@@ -76,9 +76,8 @@ Tag four to six, not all thirteen: the ones most likely to engage, so the post d
 
 ## Gate
 ```
-== amritpal · listicle · save-this · evergreen · 2020 chars · PASS with warnings
+== amritpal · listicle · save-this · evergreen · 2011 chars · PASS with warnings
    WARN  emoji in body. The house voice almost never uses them.
-   WARN  2020 characters, outside the 1,200-1,900 target band
-   WARN  1 paragraph(s) over 320 characters. Break them up; one idea per line.
+   WARN  2011 characters, outside the 1,200-1,900 target band
 ```
-The three warnings are deliberate: one emoji and the length match Sumit's original; delete the 👇 to clear the first.
+Both warnings are deliberate: the emoji and the length match Sumit's original. Delete the 👇 to clear the first.
