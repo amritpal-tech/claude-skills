@@ -148,6 +148,29 @@ repo file committed to a named branch.
 End with a short summary: the three stories, slots, gate results, open flags, and the link
 to the delivered page.
 
+### 8. Approval and scheduling (Amritpal, from 2026-12-11)
+Amritpal posts **every day at 14:00 IST**, and only after he approves the draft. Each run:
+1. Takes his post for today: the next one in his queue (queued posts move up to fill
+   consecutive days), unless a fresher story beats it. It must pass the gate.
+2. After delivering the Doc, puts the draft in the chat as a message to him: the post
+   text exactly as it would go out, the first comment, the image spec, the gate line,
+   and the verify lines in short form.
+3. Sends him a phone notification (`PushNotification`): "LinkedIn draft for 14:00 IST is
+   ready: reply approve or send edits."
+4. Stops. **The scheduled run never schedules or posts anything by itself.**
+
+When Amritpal replies in the chat:
+- **"approve"** (or a clear equivalent): schedule exactly the approved text in Buffer for
+  14:00 IST that day (`customScheduled`, Asia/Kolkata), on **his own** LinkedIn channel.
+  Find it with `list_channels` by his name; never guess an ID and never use another
+  person's channel. Add the first comment if Buffer supports it for LinkedIn; otherwise
+  give him the comment to add after it goes live. Confirm with the Buffer post ID and time.
+- **Edits:** apply them, re-run the gate, show the new version, and wait for approval again.
+- **Approval after 14:00 IST:** ask whether to schedule for the next free time or skip the day.
+- **No reply:** nothing is scheduled. A missed day is skipped, not doubled up.
+- **His channel isn't in the Buffer account the connector reaches:** say so, and give him
+  the final text and image spec to post himself.
+
 ## Rules that do not bend
 
 - **Nothing invented.** No fake first-person experience, no rounded or upgraded numbers,

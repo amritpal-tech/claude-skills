@@ -29,10 +29,10 @@ PROFILES = {
     "amritpal": {
         "name": "Amrit Pal Singh",
         "lane": "Marketing / SEO / AEO",
-        "market": "Europe (CET 09:30, UK 08:30)",
-        "market_tz": "Europe/Paris",
-        "market_time": (9, 30),
-        "days": ["Tue", "Thu", "Fri"],
+        "market": "14:00 IST fixed, chosen by Amritpal 2026-12-11 (CET 09:30 in winter)",
+        "market_tz": "Asia/Kolkata",
+        "market_time": (14, 0),
+        "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
     },
     "sumit": {
         "name": "Sumit Nautiyal",

@@ -69,7 +69,7 @@ automated draft.
 with live web search. Never imply it tests ChatGPT, Gemini or "every engine". It belongs in
 the first comment, one line, only when the post is about AI visibility.
 
-**Slot:** Tue, Thu, Fri. 09:30 CET (13:00 IST in summer time, 14:00 IST in winter).
+**Slot:** every day at 14:00 IST, fixed (Amritpal's choice, 2026-12-11; was Tue, Thu, Fri at 09:30 CET). Each post goes out only after he approves the draft; see "Approval and scheduling" in SKILL.md.
 
 ---
 
